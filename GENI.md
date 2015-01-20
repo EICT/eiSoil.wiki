@@ -9,7 +9,7 @@ A GENI test bed needs three entities:
 * **Clearinghouse** (CH): A server to provide the experimenter with the needed credentials to send to the AM (certificates and credentials).
 * **Client**: The client sends the experimenters request to the AM. First, the it retrieves the user's certificate and credentials from the CH (if not availabe already). Second, it sends the actual request to the AM.
 
-![GCF Setup](https://raw.githubusercontent.com/EICT/eiSoil/development/doc/img/gcf_setup.jpg)
+![GCF Setup](https://raw.githubusercontent.com/EICT/eiSoil/master/doc/img/gcf_setup.jpg)
 
 ## GCF
 
@@ -122,13 +122,13 @@ The Resource Manager is a free-form plugin which handles the allocation, provisi
 
 Let's say the experimenter uses omni as a client. He specifies his resource wishes and omni sends a request to the Aggregate Manager. The XML-RPC framework takes the request and passes it on to the GENI v3 RPC Plugin. The RPC handler acquires all sorts of information from the request/client and passes all information to the Delegate. The Delegate may take the parameters and change the RSpec to domain-specific [value objects](http://en.wikipedia.org/wiki/Value_object) which can then be sent to the Resource Manager's methods.
 
-![eiSoil - GENI - Knowledge](https://raw.githubusercontent.com/EICT/eiSoil/development/doc/img/knowledge.jpg)
+![eiSoil - GENI - Knowledge](https://raw.githubusercontent.com/EICT/eiSoil/master/doc/img/knowledge.jpg)
 
 **Implementing an AM**
 
 Usually, the RPC Handler stays as it is. There are no changes required. First, you would implement the Resource Manager as a new plugin. The methods and value objects can be defined freely to fit the resource type and requirements. Second, you would create a new Delegate to translate the GENI methods, specification language and authentication schemas to your Resource Manager.
 
-<!-- ![eiSoil - GENI - Roles](https://raw.githubusercontent.com/EICT/eiSoil/development/doc/img/roles.jpg) -->
+<!-- ![eiSoil - GENI - Roles](https://raw.githubusercontent.com/EICT/eiSoil/master/doc/img/roles.jpg) -->
 
 ## RPC Handler
 
