@@ -5,7 +5,7 @@ Welcome to the eiSoil!
 ## Quick start
 
 Check out the slides:  
-[<img src="https://raw.github.com/EICT/eiSoil/development/doc/img/quickstart.jpg"/>](https://raw.github.com/EICT/eiSoil/development/doc/eiSoil%20Quickstart.pdf)
+[<img src="https://raw.githubusercontent.com/EICT/eiSoil/development/doc/img/quickstart.jpg"/>](https://raw.githubusercontent.com/EICT/eiSoil/development/doc/eiSoil%20Quickstart.pdf)
 
 If you have any trouble or suggestions, please feel free to contact (umartoseef) via GitHub. Thanks for using eiSoil.
 
@@ -47,4 +47,4 @@ And my name is Tom Rothe.
 
 ## Logo
 
-![GCF Setup](https://raw.github.com/EICT/eiSoil/development/doc/img/logo.jpg)
+![GCF Setup](https://raw.githubusercontent.com/EICT/eiSoil/development/doc/img/logo.jpg)
