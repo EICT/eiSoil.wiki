@@ -4,8 +4,7 @@ Welcome to the eiSoil!
 
 ## Quick start
 
-Check out the slides:  
-[Quickstart](https://raw.github.com/eict/eiSoil/master/doc/eiSoil%20Quickstart.pdf)
+Check out the slides: [Quickstart](https://raw.github.com/eict/eiSoil/master/doc/eiSoil%20Quickstart.pdf)
 
 If you have any trouble or suggestions, please feel free to contact (umartoseef) via GitHub. Thanks for using eiSoil.
 
