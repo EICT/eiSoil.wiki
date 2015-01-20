@@ -43,8 +43,6 @@ Thanks to (in no particular order): Nick Bastin, Marc Sune, Leonardo Bergesio, C
 
 Especially, thanks to Nick Bastin for supporting our efforts with his experience and ideas.
 
-And my name is Tom Rothe.
-
 ## Logo
 
 ![GCF Setup](https://raw.githubusercontent.com/EICT/eiSoil/development/doc/img/logo.jpg)
